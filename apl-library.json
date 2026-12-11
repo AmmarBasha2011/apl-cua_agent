@@ -1,0 +1,20 @@
+{
+  "name": "cua_agent",
+  "package": "cua-agent",
+  "version": "1.0.0",
+  "title": "مكتبة cua_agent للغة APL",
+  "description": "مكتبة cua_agent للغة APL. كلمات عربية للغة APL تلف حزمة cua_agent.",
+  "entry": "cua_agent_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cua-agent"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cua_agent"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cua_agent"
+}
