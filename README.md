@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة cua_agent للغة APL
 
 مكتبة cua_agent للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cua_agent`.
